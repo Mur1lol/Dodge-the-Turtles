@@ -1,0 +1,83 @@
+LIBRARY ieee;
+USE ieee.std_logic_1164.ALL;
+USE ieee.numeric_std.ALL;
+
+ENTITY collision IS
+    PORT (
+        clk   : IN  STD_LOGIC;
+        reset : IN  STD_LOGIC;
+
+        -- Posições dos jogadores
+        p1_x, p1_y : IN INTEGER;
+        p2_x, p2_y : IN INTEGER;
+
+        -- Posições dos objetos
+        obj_left_x, obj_left_y : IN INTEGER;
+        obj_right_x, obj_right_y : IN INTEGER;
+
+        -- Saídas de colisão
+        hit_p1 : OUT STD_LOGIC;
+        hit_p2 : OUT STD_LOGIC;
+        game_over : OUT STD_LOGIC
+    );
+END collision;
+
+ARCHITECTURE behavior OF collision IS
+    CONSTANT PLAYER_W : INTEGER := 32;
+    CONSTANT PLAYER_H : INTEGER := 32;
+    CONSTANT OBJ_W    : INTEGER := 32;
+    CONSTANT OBJ_H    : INTEGER := 32;
+
+    SIGNAL col_p1, col_p2 : STD_LOGIC := '0';
+    SIGNAL freeze : STD_LOGIC := '0';
+BEGIN
+
+    -------------------------------------------------
+    -- Detecção de colisão
+    -------------------------------------------------
+    process(clk, reset)
+    begin
+        if reset = '1' then
+            col_p1 <= '0';
+            col_p2 <= '0';
+            freeze <= '0';
+
+        elsif rising_edge(clk) then
+            if freeze = '0' then
+                -------------------------------------------------
+                -- Player 1 vs Objeto Esquerdo
+                -------------------------------------------------
+                if (p1_x < obj_left_x + OBJ_W) and
+                   (p1_x + PLAYER_W > obj_left_x) and
+                   (p1_y < obj_left_y + OBJ_H) and
+                   (p1_y + PLAYER_H > obj_left_y) then
+                    col_p1 <= '1';
+                else
+                    col_p1 <= '0';
+                end if;
+
+                -------------------------------------------------
+                -- Player 2 vs Objeto Direito
+                -------------------------------------------------
+                if (p2_x < obj_right_x + OBJ_W) and
+                   (p2_x + PLAYER_W > obj_right_x) and
+                   (p2_y < obj_right_y + OBJ_H) and
+                   (p2_y + PLAYER_H > obj_right_y) then
+                    col_p2 <= '1';
+                else
+                    col_p2 <= '0';
+                end if;
+
+                -- Se qualquer um colidiu, congela o jogo
+                if col_p1 = '1' or col_p2 = '1' then
+                    freeze <= '1';
+                end if;
+            end if;
+        end if;
+    end process;
+
+    hit_p1 <= col_p1;
+    hit_p2 <= col_p2;
+    game_over <= freeze;
+
+END behavior;

@@ -1,0 +1,63 @@
+LIBRARY ieee;
+USE ieee.std_logic_1164.ALL;
+USE ieee.numeric_std.ALL;
+
+ENTITY score IS
+    PORT (
+        clk     : IN  STD_LOGIC;
+        reset   : IN  STD_LOGIC;
+        obj_passed_left  : IN  STD_LOGIC;
+        obj_passed_right : IN  STD_LOGIC;
+        score_digits : OUT STD_LOGIC_VECTOR(23 DOWNTO 0)  -- 3 dígitos ASCII
+    );
+END score;
+
+ARCHITECTURE behavior OF score IS
+
+    SIGNAL score_value : INTEGER RANGE 0 TO 999 := 0;
+    SIGNAL d1, d2, d3 : INTEGER RANGE 0 TO 9 := 0;  -- centenas, dezenas, unidades
+
+BEGIN
+
+    -------------------------------------------------
+    -- Atualização do placar
+    -------------------------------------------------
+    process(clk, reset)
+    begin
+        if reset = '1' then
+            score_value <= 0;
+
+        elsif rising_edge(clk) then
+            -- Incrementa ao detectar objetos que passaram
+            if obj_passed_left = '1' then
+                if score_value < 999 then
+                    score_value <= score_value + 1;
+                end if;
+            end if;
+
+            if obj_passed_right = '1' then
+                if score_value < 999 then
+                    score_value <= score_value + 1;
+                end if;
+            end if;
+        end if;
+    end process;
+
+    -------------------------------------------------
+    -- Conversão de valor para 3 dígitos ASCII
+    -------------------------------------------------
+    process(score_value)
+        variable val : INTEGER;
+    begin
+        val := score_value;
+        d1 <= val / 100;
+        d2 <= (val / 10) mod 10;
+        d3 <= val mod 10;
+    end process;
+
+    -- Saída em formato ASCII (0x30 = '0')
+    score_digits <= std_logic_vector(to_unsigned(d1 + 48, 8)) &
+                    std_logic_vector(to_unsigned(d2 + 48, 8)) &
+                    std_logic_vector(to_unsigned(d3 + 48, 8));
+
+END behavior;

@@ -1,0 +1,31 @@
+LIBRARY ieee;
+USE ieee.std_logic_1164.ALL;
+USE ieee.numeric_std.ALL;
+
+ENTITY bin_to_bcd IS
+    PORT (
+        bin_in  : IN  STD_LOGIC_VECTOR(7 DOWNTO 0);  -- entrada binária (0–255)
+        dezena  : OUT STD_LOGIC_VECTOR(3 DOWNTO 0);  -- dígito das dezenas
+        unidade : OUT STD_LOGIC_VECTOR(3 DOWNTO 0)   -- dígito das unidades
+    );
+END bin_to_bcd;
+
+ARCHITECTURE behavior OF bin_to_bcd IS
+    SIGNAL value : INTEGER RANGE 0 TO 255;
+    SIGNAL d, u  : INTEGER RANGE 0 TO 9;
+BEGIN
+
+    process(bin_in)
+    begin
+        value <= to_integer(unsigned(bin_in));
+
+        -- Calcula os dígitos
+        d <= (value / 10) mod 10;  -- dezena
+        u <= value mod 10;         -- unidade
+
+        -- Converte para STD_LOGIC_VECTOR
+        dezena  <= std_logic_vector(to_unsigned(d, 4));
+        unidade <= std_logic_vector(to_unsigned(u, 4));
+    end process;
+
+END behavior;

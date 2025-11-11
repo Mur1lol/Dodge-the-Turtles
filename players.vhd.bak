@@ -1,0 +1,73 @@
+LIBRARY ieee;
+USE ieee.std_logic_1164.ALL;
+USE ieee.numeric_std.ALL;
+
+ENTITY players IS
+    PORT (
+        coluna  : IN  STD_LOGIC_VECTOR(9 DOWNTO 0);
+        linha   : IN  STD_LOGIC_VECTOR(9 DOWNTO 0);
+        sw1     : IN  STD_LOGIC;  -- Player 1
+        sw2     : IN  STD_LOGIC;  -- Player 2
+        pixel_players : OUT STD_LOGIC
+    );
+END players;
+
+ARCHITECTURE behavior OF players IS
+
+    -- Posições e tamanhos
+    CONSTANT PLAYER_SIZE   : INTEGER := 20;    -- Tamanho do quadrado do jogador
+    CONSTANT BASE_Y_TOP    : INTEGER := 360;   -- Linha superior dos jogadores
+    CONSTANT BASE_Y_BOTTOM : INTEGER := BASE_Y_TOP + PLAYER_SIZE;
+
+    -- Player 1 limites (lado esquerdo)
+    CONSTANT P1_LEFT_X1  : INTEGER := 60;     -- posição esquerda
+    CONSTANT P1_LEFT_X2  : INTEGER := P1_LEFT_X1 + PLAYER_SIZE;
+
+    CONSTANT P1_RIGHT_X1 : INTEGER := 220;    -- posição direita (antes da linha central)
+    CONSTANT P1_RIGHT_X2 : INTEGER := P1_RIGHT_X1 + PLAYER_SIZE;
+
+    -- Player 2 limites (lado direito)
+    CONSTANT P2_LEFT_X1  : INTEGER := 380;    -- posição esquerda (do lado direito)
+    CONSTANT P2_LEFT_X2  : INTEGER := P2_LEFT_X1 + PLAYER_SIZE;
+
+    CONSTANT P2_RIGHT_X1 : INTEGER := 540;    -- posição direita (lado extremo)
+    CONSTANT P2_RIGHT_X2 : INTEGER := P2_RIGHT_X1 + PLAYER_SIZE;
+
+BEGIN
+    process(coluna, linha, sw1, sw2)
+        variable col_int, lin_int : INTEGER;
+        variable pixel_on : STD_LOGIC := '0';
+    begin
+        col_int := to_integer(unsigned(coluna));
+        lin_int := to_integer(unsigned(linha));
+        pixel_on := '0';
+
+        -- ===== Player 1 =====
+        if (lin_int >= BASE_Y_TOP and lin_int <= BASE_Y_BOTTOM) then
+            if (sw1 = '0') then  -- esquerda
+                if (col_int >= P1_LEFT_X1 and col_int <= P1_LEFT_X2) then
+                    pixel_on := '1';
+                end if;
+            else  -- direita
+                if (col_int >= P1_RIGHT_X1 and col_int <= P1_RIGHT_X2) then
+                    pixel_on := '1';
+                end if;
+            end if;
+        end if;
+
+        -- ===== Player 2 =====
+        if (lin_int >= BASE_Y_TOP and lin_int <= BASE_Y_BOTTOM) then
+            if (sw2 = '0') then  -- esquerda
+                if (col_int >= P2_LEFT_X1 and col_int <= P2_LEFT_X2) then
+                    pixel_on := '1';
+                end if;
+            else  -- direita
+                if (col_int >= P2_RIGHT_X1 and col_int <= P2_RIGHT_X2) then
+                    pixel_on := '1';
+                end if;
+            end if;
+        end if;
+
+        pixel_players <= pixel_on;
+    end process;
+END behavior;

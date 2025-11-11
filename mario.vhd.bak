@@ -1,0 +1,71 @@
+LIBRARY ieee;
+USE ieee.std_logic_1164.ALL;
+USE ieee.numeric_std.ALL;
+
+ENTITY mario IS
+    PORT (
+        coluna  : IN  STD_LOGIC_VECTOR(9 DOWNTO 0);
+        linha   : IN  STD_LOGIC_VECTOR(9 DOWNTO 0);
+        base_x  : IN  INTEGER;  -- posição inicial X
+        base_y  : IN  INTEGER;  -- posição inicial Y
+        flip    : IN  STD_LOGIC; -- '0' = normal / '1' = espelhado
+        pixel_mario : OUT STD_LOGIC
+    );
+END mario;
+
+ARCHITECTURE behavior OF mario IS
+
+    TYPE sprite_array IS ARRAY (0 TO 15, 0 TO 15) OF STD_LOGIC;
+
+    -- 1 = pixel preto (ligado), 0 = fundo
+    CONSTANT mario : sprite_array := (
+    -- 16x16 baseado no sprite clássico, ajustado para preto e branco
+
+    ( "0000111100000000" ),
+    ( "0001111110000000" ),
+    ( "0011111111000000" ),
+    ( "0111011111100000" ),
+    ( "0111111111100000" ),
+    ( "1111111111110000" ),
+    ( "1111111111110000" ),
+    ( "1111111111110000" ),
+    ( "1111111111110000" ),
+    ( "0111111111100000" ),
+    ( "0011111111000000" ),
+    ( "0011111111000000" ),
+    ( "0001111110000000" ),
+    ( "0000111100000000" ),
+    ( "0000000000000000" ),
+    ( "0000000000000000" )
+    );
+
+BEGIN
+
+    process(coluna, linha)
+        variable col_int, lin_int : INTEGER;
+        variable x, y : INTEGER;
+        variable bit_x : INTEGER;
+    begin
+        col_int := to_integer(unsigned(coluna));
+        lin_int := to_integer(unsigned(linha));
+        pixel_mario <= '0';
+
+        if (col_int >= base_x and col_int < base_x + 16) and
+           (lin_int >= base_y and lin_int < base_y + 16) then
+
+            -- coordenadas locais
+            x := col_int - base_x;
+            y := lin_int - base_y;
+
+            if flip = '1' then
+                bit_x := 15 - x; -- espelha horizontalmente
+            else
+                bit_x := x;
+            end if;
+
+            if mario(y)(15 - bit_x) = '1' then
+                pixel_mario <= '1';
+            end if;
+        end if;
+    end process;
+END behavior;
