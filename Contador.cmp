@@ -19,6 +19,7 @@ component Contador
 		aclr		: IN STD_LOGIC ;
 		clk_en		: IN STD_LOGIC ;
 		clock		: IN STD_LOGIC ;
+		cnt_en		: IN STD_LOGIC ;
 		q		: OUT STD_LOGIC_VECTOR (7 DOWNTO 0)
 	);
 end component;

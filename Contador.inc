@@ -17,7 +17,8 @@ FUNCTION Contador
 (
 	aclr,
 	clk_en,
-	clock
+	clock,
+	cnt_en
 )
 
 RETURNS (

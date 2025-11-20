@@ -8,7 +8,8 @@ entity score is
         reset : in std_logic;
         obj_passed_left : in std_logic;
         obj_passed_right : in std_logic;
-        score_digits : out std_logic_vector(23 downto 0) -- 3 dígitos ASCII
+        score_digits : out std_logic_vector(23 downto 0); -- 3 dígitos ASCII
+		  score_number : out std_logic_vector(10 downto 0) -- 11 bits
     );
 end score;
 
@@ -59,5 +60,6 @@ begin
     score_digits <= std_logic_vector(to_unsigned(d1 + 48, 8)) &
         std_logic_vector(to_unsigned(d2 + 48, 8)) &
         std_logic_vector(to_unsigned(d3 + 48, 8));
+	 score_number <= std_logic_vector(to_unsigned(score_value, 11));
 
 end behavior;

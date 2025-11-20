@@ -6,4 +6,5 @@ DEVICE_FAMILY="MAX 10"
 aclr
 clk_en
 clock
+cnt_en
 q

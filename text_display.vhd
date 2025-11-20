@@ -55,7 +55,7 @@ begin
         data => font_data
     );
 
-    process (coluna, linha)
+    process (coluna, linha, score_in, hit_p1, hit_p2, font_data)
         -- usamos variáveis aqui
         variable col_int, lin_int : integer;
         variable char_index : integer;

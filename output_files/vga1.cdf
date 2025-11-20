@@ -4,7 +4,7 @@ JedecChain;
 	DefaultMfr(6E);
 
 	P ActionCode(Cfg)
-		Device PartName(10M50DAF484) Path("D:/UTFPR/Logica/VGA_EXEMPLO1/output_files/") File("vga1.sof") MfrSpec(OpMask(1));
+		Device PartName(10M50DAF484) Path("D:/UTFPR/Logica/Trabalho_Final/output_files/") File("vga1.sof") MfrSpec(OpMask(1));
 
 ChainEnd;
 

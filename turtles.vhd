@@ -9,6 +9,7 @@ entity turtles is
         coluna : in std_logic_vector(9 downto 0);
         linha : in std_logic_vector(9 downto 0);
         gameover : in std_logic;
+		  score_num : in std_logic_vector (10 downto 0);
         pixel_turtles : out std_logic;
         obj_passed_left : out std_logic;
         obj_passed_right : out std_logic;
@@ -25,7 +26,7 @@ architecture behavior of turtles is
     constant OBJ_SIZE : integer := 32;
     constant SCREEN_H : integer := 408; -- 408 + 32
     constant SPEED : integer := 10;
-    constant MIN_DELAY : integer := 0; -- intervalo mínimo entre spawns por lado
+    constant MIN_PONTOS : integer := 20;
 
     type sprite_array is array (0 to 31, 0 to 31) of std_logic;
 
@@ -68,13 +69,18 @@ architecture behavior of turtles is
     constant POS_LEFT : pos_array := (60, 220);
     constant POS_RIGHT : pos_array := (380, 540);
 
-    signal x_left, y_left : integer := 60;
-    signal x_right, y_right : integer := 380;
+    signal x_left  : integer := 60;
+	 signal y_left  : integer := 60;
+	 
+    signal x_right : integer := 380;
+	 signal y_right : integer := 380;
 
     signal timer_left, timer_right : integer := 0;
     signal rand_left, rand_right : integer := 1;
 
-    signal seed_counter : integer range 0 to 255 := 0;
+    signal seed_counter : integer range 0 to 3 := 0;
+	 signal first_game : std_logic := '0';
+	 signal turtle_speed : integer := SPEED;
 
 begin
 
@@ -84,9 +90,9 @@ begin
     process (clk, reset)
     begin
         if reset = '1' then
-            y_left <= 60;
-            y_right <= 150;
-
+            y_left <= seed_counter * OBJ_SIZE*3 + 6;
+            y_right <= (seed_counter + 1) mod 2 * OBJ_SIZE*3 + 6;
+				
             rand_left <= (rand_left * 5 + rand_right * 3 + 7) mod 97;
             rand_right <= (rand_right * 7 + rand_left * 2 + 5) mod 89;
 
@@ -99,8 +105,22 @@ begin
             timer_right <= 0;
 
         elsif rising_edge(clk) then
-            seed_counter <= (seed_counter + 1) mod 255;
+            seed_counter <= (seed_counter + 1) mod 2;
+				if first_game = '0' then
+					y_left <= seed_counter * OBJ_SIZE*3 + 6;
+					y_right <= (seed_counter + 1) mod 2 * OBJ_SIZE*3 + 6;
+					
+					rand_left <= (rand_left * 5 + rand_right * 3 + 7) mod 97;
+					rand_right <= (rand_right * 7 + rand_left * 2 + 5) mod 89;
+
+					x_left <= POS_LEFT(rand_left mod 2);
+					x_right <= POS_RIGHT(rand_right mod 2);
+
+					first_game <= '1';
+				end if;
+				
             if gameover = '0' then
+					 turtle_speed <= SPEED + 2 * (to_integer(unsigned(score_num)) / MIN_PONTOS);
                 obj_passed_left <= '0';
                 obj_passed_right <= '0';
 
@@ -108,38 +128,32 @@ begin
                 -- tartaruga do lado esquerdo
                 -------------------------------------------------
                 if y_left < SCREEN_H - OBJ_SIZE then
-                    y_left <= y_left + SPEED;
+                    y_left <= y_left + turtle_speed;
                 else
                     -- tartaruga passou completamente da tela
                     obj_passed_left <= '1';
 
-                    if timer_left >= MIN_DELAY then
-                        timer_left <= 0;
-                        y_left <= 0;
-                        rand_left <= (rand_left * 7 + 3) mod 97;
-                        x_left <= POS_LEFT(rand_left mod 2);
-                    else
-                        timer_left <= timer_left + 1;
-                    end if;
+							timer_left <= 0;
+							y_left <= 0;
+							rand_left <= (rand_left * 7 + 3) mod 97;
+							x_left <= POS_LEFT(rand_left mod 2);
+                    
                 end if;
 
                 -------------------------------------------------
                 -- tartaruga do lado direito
                 -------------------------------------------------
                 if y_right < SCREEN_H - OBJ_SIZE then
-                    y_right <= y_right + SPEED;
+                    y_right <= y_right + turtle_speed;
                 else
                     -- tartaruga passou completamente da tela
                     obj_passed_right <= '1';
 
-                    if timer_right >= MIN_DELAY then
-                        timer_right <= 0;
-                        y_right <= 0;
-                        rand_right <= (rand_right * 11 + 5) mod 89;
-                        x_right <= POS_RIGHT(rand_right mod 2);
-                    else
-                        timer_right <= timer_right + 1;
-                    end if;
+							timer_right <= 0;
+							y_right <= 0;
+							rand_right <= (rand_right * 11 + 5) mod 89;
+							x_right <= POS_RIGHT(rand_right mod 2);
+                    
                 end if;
             end if;
         end if;

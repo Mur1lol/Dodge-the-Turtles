@@ -45,6 +45,7 @@ ENTITY Contador IS
 		aclr		: IN STD_LOGIC ;
 		clk_en		: IN STD_LOGIC ;
 		clock		: IN STD_LOGIC ;
+		cnt_en		: IN STD_LOGIC ;
 		q		: OUT STD_LOGIC_VECTOR (7 DOWNTO 0)
 	);
 END Contador;
@@ -67,6 +68,7 @@ ARCHITECTURE SYN OF contador IS
 			aclr	: IN STD_LOGIC ;
 			clk_en	: IN STD_LOGIC ;
 			clock	: IN STD_LOGIC ;
+			cnt_en	: IN STD_LOGIC ;
 			q	: OUT STD_LOGIC_VECTOR (7 DOWNTO 0)
 	);
 	END COMPONENT;
@@ -85,6 +87,7 @@ BEGIN
 		aclr => aclr,
 		clk_en => clk_en,
 		clock => clock,
+		cnt_en => cnt_en,
 		q => sub_wire0
 	);
 
@@ -100,7 +103,7 @@ END SYN;
 -- Retrieval info: PRIVATE: ASET NUMERIC "0"
 -- Retrieval info: PRIVATE: ASET_ALL1 NUMERIC "1"
 -- Retrieval info: PRIVATE: CLK_EN NUMERIC "1"
--- Retrieval info: PRIVATE: CNT_EN NUMERIC "0"
+-- Retrieval info: PRIVATE: CNT_EN NUMERIC "1"
 -- Retrieval info: PRIVATE: CarryIn NUMERIC "0"
 -- Retrieval info: PRIVATE: CarryOut NUMERIC "0"
 -- Retrieval info: PRIVATE: Direction NUMERIC "0"
@@ -122,10 +125,12 @@ END SYN;
 -- Retrieval info: USED_PORT: aclr 0 0 0 0 INPUT NODEFVAL "aclr"
 -- Retrieval info: USED_PORT: clk_en 0 0 0 0 INPUT NODEFVAL "clk_en"
 -- Retrieval info: USED_PORT: clock 0 0 0 0 INPUT NODEFVAL "clock"
+-- Retrieval info: USED_PORT: cnt_en 0 0 0 0 INPUT NODEFVAL "cnt_en"
 -- Retrieval info: USED_PORT: q 0 0 8 0 OUTPUT NODEFVAL "q[7..0]"
 -- Retrieval info: CONNECT: @aclr 0 0 0 0 aclr 0 0 0 0
 -- Retrieval info: CONNECT: @clk_en 0 0 0 0 clk_en 0 0 0 0
 -- Retrieval info: CONNECT: @clock 0 0 0 0 clock 0 0 0 0
+-- Retrieval info: CONNECT: @cnt_en 0 0 0 0 cnt_en 0 0 0 0
 -- Retrieval info: CONNECT: q 0 0 8 0 @q 0 0 8 0
 -- Retrieval info: GEN_FILE: TYPE_NORMAL Contador.vhd TRUE
 -- Retrieval info: GEN_FILE: TYPE_NORMAL Contador.inc TRUE
