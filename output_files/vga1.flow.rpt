@@ -1,5 +1,5 @@
 Flow report for vga1
-Thu Nov 20 14:13:14 2025
+Mon Dec 08 21:48:32 2025
 Quartus Prime Version 18.1.0 Build 625 09/12/2018 SJ Lite Edition
 
 
@@ -40,20 +40,20 @@ refer to the applicable agreement for further details.
 +----------------------------------------------------------------------------------+
 ; Flow Summary                                                                     ;
 +------------------------------------+---------------------------------------------+
-; Flow Status                        ; Successful - Thu Nov 20 14:13:07 2025       ;
+; Flow Status                        ; Successful - Mon Dec 08 21:48:24 2025       ;
 ; Quartus Prime Version              ; 18.1.0 Build 625 09/12/2018 SJ Lite Edition ;
 ; Revision Name                      ; vga1                                        ;
 ; Top-level Entity Name              ; vga1                                        ;
 ; Family                             ; MAX 10                                      ;
 ; Device                             ; 10M50DAF484C7G                              ;
 ; Timing Models                      ; Final                                       ;
-; Total logic elements               ; 9,167 / 49,760 ( 18 % )                     ;
-;     Total combinational functions  ; 9,161 / 49,760 ( 18 % )                     ;
-;     Dedicated logic registers      ; 194 / 49,760 ( < 1 % )                      ;
-; Total registers                    ; 194                                         ;
-; Total pins                         ; 67 / 360 ( 19 % )                           ;
+; Total logic elements               ; 11,206 / 49,760 ( 23 % )                    ;
+;     Total combinational functions  ; 9,813 / 49,760 ( 20 % )                     ;
+;     Dedicated logic registers      ; 2,109 / 49,760 ( 4 % )                      ;
+; Total registers                    ; 2109                                        ;
+; Total pins                         ; 332 / 360 ( 92 % )                          ;
 ; Total virtual pins                 ; 0                                           ;
-; Total memory bits                  ; 0 / 1,677,312 ( 0 % )                       ;
+; Total memory bits                  ; 32,896 / 1,677,312 ( 2 % )                  ;
 ; Embedded Multiplier 9-bit elements ; 4 / 288 ( 1 % )                             ;
 ; Total PLLs                         ; 1 / 4 ( 25 % )                              ;
 ; UFM blocks                         ; 0 / 1 ( 0 % )                               ;
@@ -66,54 +66,84 @@ refer to the applicable agreement for further details.
 +-------------------+---------------------+
 ; Option            ; Setting             ;
 +-------------------+---------------------+
-; Start date & time ; 11/20/2025 14:11:48 ;
+; Start date & time ; 12/08/2025 21:47:03 ;
 ; Main task         ; Compilation         ;
 ; Revision Name     ; vga1                ;
 +-------------------+---------------------+
 
 
-+-------------------------------------------------------------------------------------------------------------------------------+
-; Flow Non-Default Global Settings                                                                                              ;
-+-------------------------------------+----------------------------------------+---------------+-------------------+------------+
-; Assignment Name                     ; Value                                  ; Default Value ; Entity Name       ; Section Id ;
-+-------------------------------------+----------------------------------------+---------------+-------------------+------------+
-; COMPILER_SIGNATURE_ID               ; 27214220494827.176365870819052         ; --            ; --                ; --         ;
-; MAX_CORE_JUNCTION_TEMP              ; 85                                     ; --            ; --                ; --         ;
-; MIN_CORE_JUNCTION_TEMP              ; 0                                      ; --            ; --                ; --         ;
-; MISC_FILE                           ; pll_25MHz.cmp                          ; --            ; --                ; --         ;
-; MISC_FILE                           ; pll_25MHz.ppf                          ; --            ; --                ; --         ;
-; MISC_FILE                           ; CounterCLK.bsf                         ; --            ; --                ; --         ;
-; MISC_FILE                           ; CounterCLK_inst.vhd                    ; --            ; --                ; --         ;
-; MISC_FILE                           ; CounterCLK.inc                         ; --            ; --                ; --         ;
-; MISC_FILE                           ; CounterCLK.cmp                         ; --            ; --                ; --         ;
-; MISC_FILE                           ; Contador.bsf                           ; --            ; --                ; --         ;
-; MISC_FILE                           ; Contador_inst.vhd                      ; --            ; --                ; --         ;
-; MISC_FILE                           ; Contador.inc                           ; --            ; --                ; --         ;
-; MISC_FILE                           ; Contador.cmp                           ; --            ; --                ; --         ;
-; MISC_FILE                           ; Comparador.bsf                         ; --            ; --                ; --         ;
-; MISC_FILE                           ; Comparador_inst.vhd                    ; --            ; --                ; --         ;
-; MISC_FILE                           ; Comparador.inc                         ; --            ; --                ; --         ;
-; MISC_FILE                           ; Comparador.cmp                         ; --            ; --                ; --         ;
-; MISC_FILE                           ; ROM_HEX.bsf                            ; --            ; --                ; --         ;
-; MISC_FILE                           ; ROM_HEX_inst.vhd                       ; --            ; --                ; --         ;
-; MISC_FILE                           ; ROM_HEX.inc                            ; --            ; --                ; --         ;
-; MISC_FILE                           ; ROM_HEX.cmp                            ; --            ; --                ; --         ;
-; OUTPUT_IO_TIMING_FAR_END_VMEAS      ; Half Signal Swing                      ; --            ; --                ; --         ;
-; OUTPUT_IO_TIMING_FAR_END_VMEAS      ; Half Signal Swing                      ; --            ; --                ; --         ;
-; OUTPUT_IO_TIMING_NEAR_END_VMEAS     ; Half Vccio                             ; --            ; --                ; --         ;
-; OUTPUT_IO_TIMING_NEAR_END_VMEAS     ; Half Vccio                             ; --            ; --                ; --         ;
-; PARTITION_COLOR                     ; -- (Not supported for targeted family) ; --            ; DE10_LITE_Default ; Top        ;
-; PARTITION_COLOR                     ; -- (Not supported for targeted family) ; --            ; --                ; Top        ;
-; PARTITION_FITTER_PRESERVATION_LEVEL ; -- (Not supported for targeted family) ; --            ; DE10_LITE_Default ; Top        ;
-; PARTITION_FITTER_PRESERVATION_LEVEL ; -- (Not supported for targeted family) ; --            ; --                ; Top        ;
-; PARTITION_NETLIST_TYPE              ; -- (Not supported for targeted family) ; --            ; DE10_LITE_Default ; Top        ;
-; PARTITION_NETLIST_TYPE              ; -- (Not supported for targeted family) ; --            ; --                ; Top        ;
-; POWER_BOARD_THERMAL_MODEL           ; None (CONSERVATIVE)                    ; --            ; --                ; --         ;
-; POWER_PRESET_COOLING_SOLUTION       ; 23 MM HEAT SINK WITH 200 LFPM AIRFLOW  ; --            ; --                ; --         ;
-; PROJECT_OUTPUT_DIRECTORY            ; output_files                           ; --            ; --                ; --         ;
-; VHDL_INPUT_VERSION                  ; VHDL_2008                              ; VHDL_1993     ; --                ; --         ;
-; VHDL_SHOW_LMF_MAPPING_MESSAGES      ; Off                                    ; --            ; --                ; --         ;
-+-------------------------------------+----------------------------------------+---------------+-------------------+------------+
++--------------------------------------------------------------------------------------------------------------------------------------------+
+; Flow Non-Default Global Settings                                                                                                           ;
++-------------------------------------+-----------------------------------------------+---------------+-------------------+------------------+
+; Assignment Name                     ; Value                                         ; Default Value ; Entity Name       ; Section Id       ;
++-------------------------------------+-----------------------------------------------+---------------+-------------------+------------------+
+; COMPILER_SIGNATURE_ID               ; 27214220494827.176524122316736                ; --            ; --                ; --               ;
+; ENABLE_SIGNALTAP                    ; On                                            ; --            ; --                ; --               ;
+; MAX_CORE_JUNCTION_TEMP              ; 85                                            ; --            ; --                ; --               ;
+; MIN_CORE_JUNCTION_TEMP              ; 0                                             ; --            ; --                ; --               ;
+; MISC_FILE                           ; pll_25MHz.cmp                                 ; --            ; --                ; --               ;
+; MISC_FILE                           ; pll_25MHz.ppf                                 ; --            ; --                ; --               ;
+; MISC_FILE                           ; CounterCLK.bsf                                ; --            ; --                ; --               ;
+; MISC_FILE                           ; CounterCLK_inst.vhd                           ; --            ; --                ; --               ;
+; MISC_FILE                           ; CounterCLK.inc                                ; --            ; --                ; --               ;
+; MISC_FILE                           ; CounterCLK.cmp                                ; --            ; --                ; --               ;
+; MISC_FILE                           ; Contador.bsf                                  ; --            ; --                ; --               ;
+; MISC_FILE                           ; Contador_inst.vhd                             ; --            ; --                ; --               ;
+; MISC_FILE                           ; Contador.inc                                  ; --            ; --                ; --               ;
+; MISC_FILE                           ; Contador.cmp                                  ; --            ; --                ; --               ;
+; MISC_FILE                           ; Comparador.bsf                                ; --            ; --                ; --               ;
+; MISC_FILE                           ; Comparador_inst.vhd                           ; --            ; --                ; --               ;
+; MISC_FILE                           ; Comparador.inc                                ; --            ; --                ; --               ;
+; MISC_FILE                           ; Comparador.cmp                                ; --            ; --                ; --               ;
+; MISC_FILE                           ; ROM_HEX.bsf                                   ; --            ; --                ; --               ;
+; MISC_FILE                           ; ROM_HEX_inst.vhd                              ; --            ; --                ; --               ;
+; MISC_FILE                           ; ROM_HEX.inc                                   ; --            ; --                ; --               ;
+; MISC_FILE                           ; ROM_HEX.cmp                                   ; --            ; --                ; --               ;
+; OUTPUT_IO_TIMING_FAR_END_VMEAS      ; Half Signal Swing                             ; --            ; --                ; --               ;
+; OUTPUT_IO_TIMING_FAR_END_VMEAS      ; Half Signal Swing                             ; --            ; --                ; --               ;
+; OUTPUT_IO_TIMING_NEAR_END_VMEAS     ; Half Vccio                                    ; --            ; --                ; --               ;
+; OUTPUT_IO_TIMING_NEAR_END_VMEAS     ; Half Vccio                                    ; --            ; --                ; --               ;
+; PARTITION_COLOR                     ; -- (Not supported for targeted family)        ; --            ; DE10_LITE_Default ; Top              ;
+; PARTITION_COLOR                     ; -- (Not supported for targeted family)        ; --            ; --                ; Top              ;
+; PARTITION_FITTER_PRESERVATION_LEVEL ; -- (Not supported for targeted family)        ; --            ; DE10_LITE_Default ; Top              ;
+; PARTITION_FITTER_PRESERVATION_LEVEL ; -- (Not supported for targeted family)        ; --            ; --                ; Top              ;
+; PARTITION_NETLIST_TYPE              ; -- (Not supported for targeted family)        ; --            ; DE10_LITE_Default ; Top              ;
+; PARTITION_NETLIST_TYPE              ; -- (Not supported for targeted family)        ; --            ; --                ; Top              ;
+; POWER_BOARD_THERMAL_MODEL           ; None (CONSERVATIVE)                           ; --            ; --                ; --               ;
+; POWER_PRESET_COOLING_SOLUTION       ; 23 MM HEAT SINK WITH 200 LFPM AIRFLOW         ; --            ; --                ; --               ;
+; PROJECT_OUTPUT_DIRECTORY            ; output_files                                  ; --            ; --                ; --               ;
+; SLD_FILE                            ; db/stp3_auto_stripped.stp                     ; --            ; --                ; --               ;
+; SLD_NODE_CREATOR_ID                 ; 110                                           ; --            ; --                ; auto_signaltap_0 ;
+; SLD_NODE_ENTITY_NAME                ; sld_signaltap                                 ; --            ; --                ; auto_signaltap_0 ;
+; SLD_NODE_PARAMETER_ASSIGNMENT       ; SLD_RAM_BLOCK_TYPE=AUTO                       ; --            ; --                ; auto_signaltap_0 ;
+; SLD_NODE_PARAMETER_ASSIGNMENT       ; SLD_DATA_BITS=257                             ; --            ; --                ; auto_signaltap_0 ;
+; SLD_NODE_PARAMETER_ASSIGNMENT       ; SLD_STORAGE_QUALIFIER_BITS=257                ; --            ; --                ; auto_signaltap_0 ;
+; SLD_NODE_PARAMETER_ASSIGNMENT       ; SLD_NODE_INFO=805334528                       ; --            ; --                ; auto_signaltap_0 ;
+; SLD_NODE_PARAMETER_ASSIGNMENT       ; SLD_POWER_UP_TRIGGER=0                        ; --            ; --                ; auto_signaltap_0 ;
+; SLD_NODE_PARAMETER_ASSIGNMENT       ; SLD_STORAGE_QUALIFIER_INVERSION_MASK_LENGTH=0 ; --            ; --                ; auto_signaltap_0 ;
+; SLD_NODE_PARAMETER_ASSIGNMENT       ; SLD_ATTRIBUTE_MEM_MODE=OFF                    ; --            ; --                ; auto_signaltap_0 ;
+; SLD_NODE_PARAMETER_ASSIGNMENT       ; SLD_STATE_FLOW_USE_GENERATED=0                ; --            ; --                ; auto_signaltap_0 ;
+; SLD_NODE_PARAMETER_ASSIGNMENT       ; SLD_STATE_BITS=11                             ; --            ; --                ; auto_signaltap_0 ;
+; SLD_NODE_PARAMETER_ASSIGNMENT       ; SLD_BUFFER_FULL_STOP=1                        ; --            ; --                ; auto_signaltap_0 ;
+; SLD_NODE_PARAMETER_ASSIGNMENT       ; SLD_CURRENT_RESOURCE_WIDTH=1                  ; --            ; --                ; auto_signaltap_0 ;
+; SLD_NODE_PARAMETER_ASSIGNMENT       ; SLD_INCREMENTAL_ROUTING=1                     ; --            ; --                ; auto_signaltap_0 ;
+; SLD_NODE_PARAMETER_ASSIGNMENT       ; SLD_TRIGGER_LEVEL=1                           ; --            ; --                ; auto_signaltap_0 ;
+; SLD_NODE_PARAMETER_ASSIGNMENT       ; SLD_TRIGGER_IN_ENABLED=0                      ; --            ; --                ; auto_signaltap_0 ;
+; SLD_NODE_PARAMETER_ASSIGNMENT       ; SLD_TRIGGER_PIPELINE=0                        ; --            ; --                ; auto_signaltap_0 ;
+; SLD_NODE_PARAMETER_ASSIGNMENT       ; SLD_RAM_PIPELINE=0                            ; --            ; --                ; auto_signaltap_0 ;
+; SLD_NODE_PARAMETER_ASSIGNMENT       ; SLD_COUNTER_PIPELINE=0                        ; --            ; --                ; auto_signaltap_0 ;
+; SLD_NODE_PARAMETER_ASSIGNMENT       ; SLD_ADVANCED_TRIGGER_ENTITY=basic,1,          ; --            ; --                ; auto_signaltap_0 ;
+; SLD_NODE_PARAMETER_ASSIGNMENT       ; SLD_TRIGGER_LEVEL_PIPELINE=1                  ; --            ; --                ; auto_signaltap_0 ;
+; SLD_NODE_PARAMETER_ASSIGNMENT       ; SLD_ENABLE_ADVANCED_TRIGGER=0                 ; --            ; --                ; auto_signaltap_0 ;
+; SLD_NODE_PARAMETER_ASSIGNMENT       ; SLD_SEGMENT_SIZE=128                          ; --            ; --                ; auto_signaltap_0 ;
+; SLD_NODE_PARAMETER_ASSIGNMENT       ; SLD_SAMPLE_DEPTH=128                          ; --            ; --                ; auto_signaltap_0 ;
+; SLD_NODE_PARAMETER_ASSIGNMENT       ; SLD_TRIGGER_BITS=1                            ; --            ; --                ; auto_signaltap_0 ;
+; SLD_NODE_PARAMETER_ASSIGNMENT       ; SLD_INVERSION_MASK=000000000000000000000000   ; --            ; --                ; auto_signaltap_0 ;
+; SLD_NODE_PARAMETER_ASSIGNMENT       ; SLD_INVERSION_MASK_LENGTH=24                  ; --            ; --                ; auto_signaltap_0 ;
+; USE_SIGNALTAP_FILE                  ; output_files/stp3.stp                         ; --            ; --                ; --               ;
+; VHDL_INPUT_VERSION                  ; VHDL_2008                                     ; VHDL_1993     ; --                ; --               ;
+; VHDL_SHOW_LMF_MAPPING_MESSAGES      ; Off                                           ; --            ; --                ; --               ;
++-------------------------------------+-----------------------------------------------+---------------+-------------------+------------------+
 
 
 +--------------------------------------------------------------------------------------------------------------------------+
@@ -121,11 +151,11 @@ refer to the applicable agreement for further details.
 +----------------------+--------------+-------------------------+---------------------+------------------------------------+
 ; Module Name          ; Elapsed Time ; Average Processors Used ; Peak Virtual Memory ; Total CPU Time (on all processors) ;
 +----------------------+--------------+-------------------------+---------------------+------------------------------------+
-; Analysis & Synthesis ; 00:00:25     ; 1.0                     ; 4920 MB             ; 00:00:34                           ;
-; Fitter               ; 00:00:49     ; 2.0                     ; 6329 MB             ; 00:02:24                           ;
-; Assembler            ; 00:00:02     ; 1.0                     ; 4705 MB             ; 00:00:03                           ;
-; Timing Analyzer      ; 00:00:06     ; 4.2                     ; 4990 MB             ; 00:00:17                           ;
-; Total                ; 00:01:22     ; --                      ; --                  ; 00:03:18                           ;
+; Analysis & Synthesis ; 00:00:36     ; 1.0                     ; 4958 MB             ; 00:00:57                           ;
+; Fitter               ; 00:00:37     ; 1.7                     ; 6340 MB             ; 00:01:13                           ;
+; Assembler            ; 00:00:03     ; 1.0                     ; 4717 MB             ; 00:00:03                           ;
+; Timing Analyzer      ; 00:00:07     ; 3.2                     ; 5018 MB             ; 00:00:18                           ;
+; Total                ; 00:01:23     ; --                      ; --                  ; 00:02:31                           ;
 +----------------------+--------------+-------------------------+---------------------+------------------------------------+
 
 

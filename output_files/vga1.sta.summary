@@ -2,184 +2,64 @@
 Timing Analyzer Summary
 ------------------------------------------------------------
 
-Type  : Slow 1200mV 85C Model Setup 'CounterCLK:inst11|lpm_counter:LPM_COUNTER_component|cntr_j5h:auto_generated|counter_reg_bit[20]'
-Slack : -160.238
-TNS   : -10601.799
-
-Type  : Slow 1200mV 85C Model Setup 'inst1|altpll_component|auto_generated|pll1|clk[0]'
-Slack : -35.711
-TNS   : -35.711
-
-Type  : Slow 1200mV 85C Model Setup 'KEY[0]'
-Slack : -17.778
-TNS   : -849.439
-
-Type  : Slow 1200mV 85C Model Setup 'MAX10_CLK1_50'
-Slack : -1.852
-TNS   : -1.852
-
-Type  : Slow 1200mV 85C Model Hold 'inst1|altpll_component|auto_generated|pll1|clk[0]'
-Slack : 0.341
+Type  : Slow 1200mV 85C Model Setup 'altera_reserved_tck'
+Slack : 44.042
 TNS   : 0.000
 
-Type  : Slow 1200mV 85C Model Hold 'CounterCLK:inst11|lpm_counter:LPM_COUNTER_component|cntr_j5h:auto_generated|counter_reg_bit[20]'
-Slack : 0.356
+Type  : Slow 1200mV 85C Model Hold 'altera_reserved_tck'
+Slack : 0.340
 TNS   : 0.000
 
-Type  : Slow 1200mV 85C Model Hold 'KEY[0]'
-Slack : 0.618
+Type  : Slow 1200mV 85C Model Recovery 'altera_reserved_tck'
+Slack : 95.068
 TNS   : 0.000
 
-Type  : Slow 1200mV 85C Model Hold 'MAX10_CLK1_50'
-Slack : 0.628
+Type  : Slow 1200mV 85C Model Removal 'altera_reserved_tck'
+Slack : 1.328
 TNS   : 0.000
 
-Type  : Slow 1200mV 85C Model Recovery 'CounterCLK:inst11|lpm_counter:LPM_COUNTER_component|cntr_j5h:auto_generated|counter_reg_bit[20]'
-Slack : -1.987
-TNS   : -260.108
-
-Type  : Slow 1200mV 85C Model Removal 'CounterCLK:inst11|lpm_counter:LPM_COUNTER_component|cntr_j5h:auto_generated|counter_reg_bit[20]'
-Slack : 1.598
+Type  : Slow 1200mV 85C Model Minimum Pulse Width 'altera_reserved_tck'
+Slack : 49.538
 TNS   : 0.000
 
-Type  : Slow 1200mV 85C Model Minimum Pulse Width 'KEY[0]'
-Slack : -3.000
-TNS   : -3.000
-
-Type  : Slow 1200mV 85C Model Minimum Pulse Width 'CounterCLK:inst11|lpm_counter:LPM_COUNTER_component|cntr_j5h:auto_generated|counter_reg_bit[20]'
-Slack : -1.403
-TNS   : -213.256
-
-Type  : Slow 1200mV 85C Model Minimum Pulse Width 'collision:collision|freeze'
-Slack : 0.388
+Type  : Slow 1200mV 0C Model Setup 'altera_reserved_tck'
+Slack : 44.519
 TNS   : 0.000
 
-Type  : Slow 1200mV 85C Model Minimum Pulse Width 'MAX10_CLK1_50'
-Slack : 9.687
+Type  : Slow 1200mV 0C Model Hold 'altera_reserved_tck'
+Slack : 0.305
 TNS   : 0.000
 
-Type  : Slow 1200mV 85C Model Minimum Pulse Width 'inst1|altpll_component|auto_generated|pll1|clk[0]'
-Slack : 19.719
+Type  : Slow 1200mV 0C Model Recovery 'altera_reserved_tck'
+Slack : 95.538
 TNS   : 0.000
 
-Type  : Slow 1200mV 0C Model Setup 'CounterCLK:inst11|lpm_counter:LPM_COUNTER_component|cntr_j5h:auto_generated|counter_reg_bit[20]'
-Slack : -145.612
-TNS   : -9635.122
-
-Type  : Slow 1200mV 0C Model Setup 'inst1|altpll_component|auto_generated|pll1|clk[0]'
-Slack : -32.413
-TNS   : -32.413
-
-Type  : Slow 1200mV 0C Model Setup 'KEY[0]'
-Slack : -16.155
-TNS   : -767.910
-
-Type  : Slow 1200mV 0C Model Setup 'MAX10_CLK1_50'
-Slack : -1.659
-TNS   : -1.659
-
-Type  : Slow 1200mV 0C Model Hold 'inst1|altpll_component|auto_generated|pll1|clk[0]'
-Slack : 0.306
+Type  : Slow 1200mV 0C Model Removal 'altera_reserved_tck'
+Slack : 1.221
 TNS   : 0.000
 
-Type  : Slow 1200mV 0C Model Hold 'CounterCLK:inst11|lpm_counter:LPM_COUNTER_component|cntr_j5h:auto_generated|counter_reg_bit[20]'
-Slack : 0.322
+Type  : Slow 1200mV 0C Model Minimum Pulse Width 'altera_reserved_tck'
+Slack : 49.549
 TNS   : 0.000
 
-Type  : Slow 1200mV 0C Model Hold 'KEY[0]'
-Slack : 0.413
+Type  : Fast 1200mV 0C Model Setup 'altera_reserved_tck'
+Slack : 47.623
 TNS   : 0.000
 
-Type  : Slow 1200mV 0C Model Hold 'MAX10_CLK1_50'
-Slack : 0.581
+Type  : Fast 1200mV 0C Model Hold 'altera_reserved_tck'
+Slack : 0.147
 TNS   : 0.000
 
-Type  : Slow 1200mV 0C Model Recovery 'CounterCLK:inst11|lpm_counter:LPM_COUNTER_component|cntr_j5h:auto_generated|counter_reg_bit[20]'
-Slack : -1.790
-TNS   : -233.641
-
-Type  : Slow 1200mV 0C Model Removal 'CounterCLK:inst11|lpm_counter:LPM_COUNTER_component|cntr_j5h:auto_generated|counter_reg_bit[20]'
-Slack : 1.602
+Type  : Fast 1200mV 0C Model Recovery 'altera_reserved_tck'
+Slack : 97.528
 TNS   : 0.000
 
-Type  : Slow 1200mV 0C Model Minimum Pulse Width 'KEY[0]'
-Slack : -3.000
-TNS   : -3.000
-
-Type  : Slow 1200mV 0C Model Minimum Pulse Width 'CounterCLK:inst11|lpm_counter:LPM_COUNTER_component|cntr_j5h:auto_generated|counter_reg_bit[20]'
-Slack : -1.403
-TNS   : -213.256
-
-Type  : Slow 1200mV 0C Model Minimum Pulse Width 'collision:collision|freeze'
-Slack : 0.484
+Type  : Fast 1200mV 0C Model Removal 'altera_reserved_tck'
+Slack : 0.565
 TNS   : 0.000
 
-Type  : Slow 1200mV 0C Model Minimum Pulse Width 'MAX10_CLK1_50'
-Slack : 9.710
-TNS   : 0.000
-
-Type  : Slow 1200mV 0C Model Minimum Pulse Width 'inst1|altpll_component|auto_generated|pll1|clk[0]'
-Slack : 19.697
-TNS   : 0.000
-
-Type  : Fast 1200mV 0C Model Setup 'CounterCLK:inst11|lpm_counter:LPM_COUNTER_component|cntr_j5h:auto_generated|counter_reg_bit[20]'
-Slack : -67.811
-TNS   : -4462.640
-
-Type  : Fast 1200mV 0C Model Setup 'inst1|altpll_component|auto_generated|pll1|clk[0]'
-Slack : -14.556
-TNS   : -14.556
-
-Type  : Fast 1200mV 0C Model Setup 'KEY[0]'
-Slack : -7.764
-TNS   : -372.202
-
-Type  : Fast 1200mV 0C Model Setup 'MAX10_CLK1_50'
-Slack : -0.697
-TNS   : -0.697
-
-Type  : Fast 1200mV 0C Model Hold 'CounterCLK:inst11|lpm_counter:LPM_COUNTER_component|cntr_j5h:auto_generated|counter_reg_bit[20]'
-Slack : 0.057
-TNS   : 0.000
-
-Type  : Fast 1200mV 0C Model Hold 'inst1|altpll_component|auto_generated|pll1|clk[0]'
-Slack : 0.149
-TNS   : 0.000
-
-Type  : Fast 1200mV 0C Model Hold 'MAX10_CLK1_50'
-Slack : 0.242
-TNS   : 0.000
-
-Type  : Fast 1200mV 0C Model Hold 'KEY[0]'
-Slack : 0.284
-TNS   : 0.000
-
-Type  : Fast 1200mV 0C Model Recovery 'CounterCLK:inst11|lpm_counter:LPM_COUNTER_component|cntr_j5h:auto_generated|counter_reg_bit[20]'
-Slack : -0.899
-TNS   : -113.990
-
-Type  : Fast 1200mV 0C Model Removal 'CounterCLK:inst11|lpm_counter:LPM_COUNTER_component|cntr_j5h:auto_generated|counter_reg_bit[20]'
-Slack : 0.477
-TNS   : 0.000
-
-Type  : Fast 1200mV 0C Model Minimum Pulse Width 'KEY[0]'
-Slack : -3.000
-TNS   : -3.000
-
-Type  : Fast 1200mV 0C Model Minimum Pulse Width 'CounterCLK:inst11|lpm_counter:LPM_COUNTER_component|cntr_j5h:auto_generated|counter_reg_bit[20]'
-Slack : -1.000
-TNS   : -152.000
-
-Type  : Fast 1200mV 0C Model Minimum Pulse Width 'collision:collision|freeze'
-Slack : 0.321
-TNS   : 0.000
-
-Type  : Fast 1200mV 0C Model Minimum Pulse Width 'MAX10_CLK1_50'
-Slack : 9.465
-TNS   : 0.000
-
-Type  : Fast 1200mV 0C Model Minimum Pulse Width 'inst1|altpll_component|auto_generated|pll1|clk[0]'
-Slack : 19.749
+Type  : Fast 1200mV 0C Model Minimum Pulse Width 'altera_reserved_tck'
+Slack : 49.390
 TNS   : 0.000
 
 ------------------------------------------------------------

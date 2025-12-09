@@ -16,6 +16,10 @@
 					"strict" : false
 				},
 				{
+					"name" : "saida_gameover",
+					"strict" : false
+				},
+				{
 					"name" : "HEX1[6]",
 					"strict" : false
 				},
@@ -76,6 +80,310 @@
 					"strict" : false
 				},
 				{
+					"name" : "saida_p1x[7]",
+					"strict" : false
+				},
+				{
+					"name" : "saida_p1x[6]",
+					"strict" : false
+				},
+				{
+					"name" : "saida_p1x[5]",
+					"strict" : false
+				},
+				{
+					"name" : "saida_p2x[9]",
+					"strict" : false
+				},
+				{
+					"name" : "saida_p2x[8]",
+					"strict" : false
+				},
+				{
+					"name" : "saida_p2x[6]",
+					"strict" : false
+				},
+				{
+					"name" : "saida_p2x[5]",
+					"strict" : false
+				},
+				{
+					"name" : "saida_xleft[7]",
+					"strict" : false
+				},
+				{
+					"name" : "saida_xleft[6]",
+					"strict" : false
+				},
+				{
+					"name" : "saida_xleft[5]",
+					"strict" : false
+				},
+				{
+					"name" : "saida_xright[9]",
+					"strict" : false
+				},
+				{
+					"name" : "saida_xright[8]",
+					"strict" : false
+				},
+				{
+					"name" : "saida_xright[6]",
+					"strict" : false
+				},
+				{
+					"name" : "saida_xright[5]",
+					"strict" : false
+				},
+				{
+					"name" : "saida_yleft[31]",
+					"strict" : false
+				},
+				{
+					"name" : "saida_yleft[30]",
+					"strict" : false
+				},
+				{
+					"name" : "saida_yleft[29]",
+					"strict" : false
+				},
+				{
+					"name" : "saida_yleft[28]",
+					"strict" : false
+				},
+				{
+					"name" : "saida_yleft[27]",
+					"strict" : false
+				},
+				{
+					"name" : "saida_yleft[26]",
+					"strict" : false
+				},
+				{
+					"name" : "saida_yleft[25]",
+					"strict" : false
+				},
+				{
+					"name" : "saida_yleft[24]",
+					"strict" : false
+				},
+				{
+					"name" : "saida_yleft[23]",
+					"strict" : false
+				},
+				{
+					"name" : "saida_yleft[22]",
+					"strict" : false
+				},
+				{
+					"name" : "saida_yleft[21]",
+					"strict" : false
+				},
+				{
+					"name" : "saida_yleft[20]",
+					"strict" : false
+				},
+				{
+					"name" : "saida_yleft[19]",
+					"strict" : false
+				},
+				{
+					"name" : "saida_yleft[18]",
+					"strict" : false
+				},
+				{
+					"name" : "saida_yleft[17]",
+					"strict" : false
+				},
+				{
+					"name" : "saida_yleft[16]",
+					"strict" : false
+				},
+				{
+					"name" : "saida_yleft[15]",
+					"strict" : false
+				},
+				{
+					"name" : "saida_yleft[14]",
+					"strict" : false
+				},
+				{
+					"name" : "saida_yleft[13]",
+					"strict" : false
+				},
+				{
+					"name" : "saida_yleft[12]",
+					"strict" : false
+				},
+				{
+					"name" : "saida_yleft[11]",
+					"strict" : false
+				},
+				{
+					"name" : "saida_yleft[10]",
+					"strict" : false
+				},
+				{
+					"name" : "saida_yleft[9]",
+					"strict" : false
+				},
+				{
+					"name" : "saida_yleft[8]",
+					"strict" : false
+				},
+				{
+					"name" : "saida_yleft[7]",
+					"strict" : false
+				},
+				{
+					"name" : "saida_yleft[6]",
+					"strict" : false
+				},
+				{
+					"name" : "saida_yleft[5]",
+					"strict" : false
+				},
+				{
+					"name" : "saida_yleft[4]",
+					"strict" : false
+				},
+				{
+					"name" : "saida_yleft[3]",
+					"strict" : false
+				},
+				{
+					"name" : "saida_yleft[2]",
+					"strict" : false
+				},
+				{
+					"name" : "saida_yleft[1]",
+					"strict" : false
+				},
+				{
+					"name" : "saida_yright[31]",
+					"strict" : false
+				},
+				{
+					"name" : "saida_yright[30]",
+					"strict" : false
+				},
+				{
+					"name" : "saida_yright[29]",
+					"strict" : false
+				},
+				{
+					"name" : "saida_yright[28]",
+					"strict" : false
+				},
+				{
+					"name" : "saida_yright[27]",
+					"strict" : false
+				},
+				{
+					"name" : "saida_yright[26]",
+					"strict" : false
+				},
+				{
+					"name" : "saida_yright[25]",
+					"strict" : false
+				},
+				{
+					"name" : "saida_yright[24]",
+					"strict" : false
+				},
+				{
+					"name" : "saida_yright[23]",
+					"strict" : false
+				},
+				{
+					"name" : "saida_yright[22]",
+					"strict" : false
+				},
+				{
+					"name" : "saida_yright[21]",
+					"strict" : false
+				},
+				{
+					"name" : "saida_yright[20]",
+					"strict" : false
+				},
+				{
+					"name" : "saida_yright[19]",
+					"strict" : false
+				},
+				{
+					"name" : "saida_yright[18]",
+					"strict" : false
+				},
+				{
+					"name" : "saida_yright[17]",
+					"strict" : false
+				},
+				{
+					"name" : "saida_yright[16]",
+					"strict" : false
+				},
+				{
+					"name" : "saida_yright[15]",
+					"strict" : false
+				},
+				{
+					"name" : "saida_yright[14]",
+					"strict" : false
+				},
+				{
+					"name" : "saida_yright[13]",
+					"strict" : false
+				},
+				{
+					"name" : "saida_yright[12]",
+					"strict" : false
+				},
+				{
+					"name" : "saida_yright[11]",
+					"strict" : false
+				},
+				{
+					"name" : "saida_yright[10]",
+					"strict" : false
+				},
+				{
+					"name" : "saida_yright[9]",
+					"strict" : false
+				},
+				{
+					"name" : "saida_yright[8]",
+					"strict" : false
+				},
+				{
+					"name" : "saida_yright[7]",
+					"strict" : false
+				},
+				{
+					"name" : "saida_yright[6]",
+					"strict" : false
+				},
+				{
+					"name" : "saida_yright[5]",
+					"strict" : false
+				},
+				{
+					"name" : "saida_yright[4]",
+					"strict" : false
+				},
+				{
+					"name" : "saida_yright[3]",
+					"strict" : false
+				},
+				{
+					"name" : "saida_yright[2]",
+					"strict" : false
+				},
+				{
+					"name" : "saida_yright[1]",
+					"strict" : false
+				},
+				{
 					"name" : "VGA_B[3]",
 					"strict" : false
 				},
@@ -132,11 +440,11 @@
 					"strict" : false
 				},
 				{
-					"name" : "MAX10_CLK1_50",
+					"name" : "KEY[0]",
 					"strict" : false
 				},
 				{
-					"name" : "KEY[0]",
+					"name" : "SW[9]",
 					"strict" : false
 				},
 				{
@@ -144,7 +452,23 @@
 					"strict" : false
 				},
 				{
-					"name" : "SW[9]",
+					"name" : "MAX10_CLK1_50",
+					"strict" : false
+				},
+				{
+					"name" : "altera_reserved_tms",
+					"strict" : false
+				},
+				{
+					"name" : "altera_reserved_tck",
+					"strict" : false
+				},
+				{
+					"name" : "altera_reserved_tdi",
+					"strict" : false
+				},
+				{
+					"name" : "altera_reserved_tdo",
 					"strict" : false
 				}
 			]
